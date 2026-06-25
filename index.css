@@ -1,0 +1,73 @@
+body {
+  margin: 0;
+}
+
+@font-face {
+  font-family: "Digital";
+  src: url("digitalfont/digital-7.ttf") format("truetype");
+}
+
+.container {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  color: white;
+  background-color: 0284C7;
+  width: 575px;
+  height: auto;
+  margin-top: 30px;
+  margin-left: auto;
+  margin-right: auto;
+  border-radius: 5px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 40;
+  border: 4px solid #1B244A;
+}
+
+.team {
+  display: flex;
+  justify-content: space-around;
+  flex-direction: column;
+  align-items: center;
+}
+
+.score {
+  background: black;
+  width: 155px;
+  height: 120px;
+  margin-top: -20px;
+  margin-bottom: 26px;
+  border-radius: 5px;
+  font-size: 90px;
+  color: #f94f6d;
+  font-family: "Digital";
+  border: 2px solid whitesmoke;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.addscore button {
+  background: transparent;
+  border: 2px solid whitesmoke;
+  color: antiquewhite;
+  width: 45px;
+  height: 45px;
+  border-radius: 5px;
+  margin-bottom: 40px;
+  font-family: "Digital";
+  font-weight: 500;
+  font-size: large;
+}
+
+.addscore button:hover {
+  cursor: pointer;
+  border-color: black;
+}
+
+.addscore button:active {
+  transform: scale(0.92);
+  background-color: #9AABD8;
+  color: #1B244A;
+}
